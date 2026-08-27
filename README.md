@@ -1,0 +1,40 @@
+# 🩸 BloodReach
+
+> A real-time blood donation platform built with React Native that connects donors and patients instantly using location-based matching and smart notifications.
+
+---
+
+## ✨ Features
+
+- 🔐 Secure Authentication (Email/Password + Google Sign-in)
+- 👥 Role-Based System (Donor & Requester workflows)
+- 📍 Location-Based Matching using geofire-common
+- 🚨 Real-Time Blood Request Alerts via FCM + Notifee
+- 🏥 Emergency request creation with hospital & urgency details
+- ❤️ Nearby donor discovery system
+- 🎨 Clean modern UI with React Native Paper & gradients
+- ⚡ Optimized performance with modular architecture
+
+---
+
+## 🛠️ Tech Stack
+
+- React Native (TypeScript)
+- Firebase Authentication
+- Firestore Database
+- Firebase Cloud Messaging (FCM)
+- Firebase Cloud Functions
+- Geolocation Services
+- Notifee Push Notifications
+- React Native Paper
+
+---
+
+## 🏗️ Architecture
+
+- **Frontend:** React Native mobile app
+- **Backend:** Firebase Cloud Functions
+- **Database:** Firestore (real-time sync)
+- **Auth:** Firebase Auth (Google + Email)
+- **Notifications:** FCM + Notifee
+- **Matching Engine:** Geo-based filtering (geofire-common)
