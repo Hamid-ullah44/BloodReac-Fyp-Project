@@ -1,40 +1,43 @@
 # 🩸 BloodReach
 
-> A real-time blood donation platform built with React Native that connects donors and patients instantly using location-based matching and smart notifications.
+> A high-performance, real-time blood donation platform built with **React Native** and **Firebase**. BloodReach bridges the gap between donors and patients by leveraging geo-spatial location matching and instant push notifications during critical medical emergencies.
 
 ---
 
 ## ✨ Features
 
-- 🔐 Secure Authentication (Email/Password + Google Sign-in)
-- 👥 Role-Based System (Donor & Requester workflows)
-- 📍 Location-Based Matching using geofire-common
-- 🚨 Real-Time Blood Request Alerts via FCM + Notifee
-- 🏥 Emergency request creation with hospital & urgency details
-- ❤️ Nearby donor discovery system
-- 🎨 Clean modern UI with React Native Paper & gradients
-- ⚡ Optimized performance with modular architecture
+* **🔐 Authentication & Onboarding:** Secure sign-in workflow supporting Email/Password and Google Sign-in.
+* **👥 Role-Based Workflows:** Customized experiences tailored for both Donors and Requesters.
+* **📍 Smart Geo-Matching:** Precise location-based donor matching powered by `geofire-common`.
+* **🚨 Real-Time Emergency Alerts:** Immediate blood request notifications dispatched via Firebase Cloud Messaging (FCM) and Notifee.
+* **🏥 Request Management:** Instant emergency request creation specifying blood group, hospital location, and urgency levels.
+* **❤️ Nearby Donor Discovery:** Interactive system to search and connect with available donors nearby.
+* **🎨 Modern UI/UX:** Clean, intuitive interface crafted with React Native Paper, custom vectors, and smooth gradients.
+* **⚡ Production-Ready Architecture:** Modular, typed codebase optimized for performance and maintainability.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- React Native (TypeScript)
-- Firebase Authentication
-- Firestore Database
-- Firebase Cloud Messaging (FCM)
-- Firebase Cloud Functions
-- Geolocation Services
-- Notifee Push Notifications
-- React Native Paper
+| Category | Technology |
+| :--- | :--- |
+| **Framework** | React Native (TypeScript) |
+| **UI Library** | React Native Paper, React Native Vector Icons |
+| **Authentication** | Firebase Authentication (Google & Email/Password) |
+| **Database** | Firestore Database (Real-time Sync) |
+| **Backend & Logic** | Firebase Cloud Functions |
+| **Geo-Matching** | `geofire-common` + Geolocation Services |
+| **Notifications** | FCM (Firebase Cloud Messaging) + Notifee |
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ Architecture Overview
 
-- **Frontend:** React Native mobile app
-- **Backend:** Firebase Cloud Functions
-- **Database:** Firestore (real-time sync)
-- **Auth:** Firebase Auth (Google + Email)
-- **Notifications:** FCM + Notifee
-- **Matching Engine:** Geo-based filtering (geofire-common)
+```text
+[ React Native Mobile App ]
+        │
+        ├──> Firebase Auth (Google & Email/Password)
+        │
+        ├──> Firestore Database (Real-time sync & Geofire Queries)
+        │
+        └──> Cloud Functions ──> FCM + Notifee ──> [ Donor Mobile Devices ]
